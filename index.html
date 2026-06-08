@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Food Ordering System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>FoodExpress</h2>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#foods">Order Foods</a></li>
+            <li><a href="#cart">Cart</a></li>
+            <li><a href="#">Special Menu</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Order Delicious Food Online</h1>
+        <p>Fresh   Fast   Tasty</p>
+    </section>
+
+    <!-- Food Section -->
+    <section id="foods">
+        <h2>Our Menu</h2>
+
+        <div id="food-container"></div>
+    </section>
+
+    <!-- Cart Section -->
+    <section id="cart">
+        <h2>Cart</h2>
+
+        <div id="cart-items"></div>
+
+        <h3 id="total">Total: ₹0</h3>
+
+        <button onclick="placeOrder()">
+            Place Order
+        </button>
+
+        <p id="status"></p>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
